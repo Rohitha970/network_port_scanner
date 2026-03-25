@@ -40,6 +40,11 @@ python main.py
 👤 Student Information:
 
 Name: T Rohitha
+
 AICTE ID: STU681206e0cfb661746011872
+  
+Internship ID: INTERNSHIP_17703809656985dea55aec7       
+
 Domain: Cybersecurity Internship
+
 Organization: Edunet Foundation / VOIS for Tech
