@@ -16,20 +16,29 @@ Library: python-nmap
 Interface: Tkinter (GUI)
 
  Internship Test Results
+ 
 I successfully validated the scanner using the following test cases:
+
 Localhost Scan (127.0.0.1): Identified active Windows services:
+
 Port 135 (MSRPC): Open
+
 Port 445 (Microsoft-DS): Open
+
 Remote Scan: Verified connectivity and port discovery using scanme.nmap.org.
+
 Error Handling: Confirmed that the GUI provides a "Resolution Error" popup when invalid IP addresses are entered.
-🚀 How to Run
+
+🚀 How to Run:
+
 Install Nmap: Ensure Nmap is installed on your OS from nmap.org.
 Install Library:
 pip install python-nmap
 Execute:
 python main.py
 
-👤 Student Information
+👤 Student Information:
+
 Name: T Rohitha
 AICTE ID: STU681206e0cfb661746011872
 Domain: Cybersecurity Internship
